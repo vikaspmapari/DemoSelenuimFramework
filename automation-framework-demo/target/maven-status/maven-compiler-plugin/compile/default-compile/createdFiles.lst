@@ -1,0 +1,8 @@
+com\testProject\pages\ApplicationsPage.class
+com\testProject\base\BaseTest.class
+com\testProject\pages\LoginPage.class
+com\testProject\base\DriverManager.class
+com\testProject\utils\ConfigReader.class
+com\testProject\utils\WaitUtils.class
+com\testProject\utils\ExtentManager.class
+com\testProject\pages\DashboardPage.class
