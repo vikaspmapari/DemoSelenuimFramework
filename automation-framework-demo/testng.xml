@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="Selenium Demo Framework">
-    <!--test name="SmokeTests">
+    <test name="SmokeTests">
         <groups>
             <run>
                 <include name="smoke"/>
@@ -10,7 +10,7 @@
         <classes>
             <class name="com.testProject.tests.LoginTest"/>
         </classes>
-    <test-->
+    </test>
 
     <test name="RegressionTests">
         <groups>
